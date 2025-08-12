@@ -1,7 +1,10 @@
-import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
+import withTM from 'next-transpile-modules';
+
+const nextConfig = {
+  transpilePackages: ['three'],
+  output: 'export',
 };
 
-export default nextConfig;
+export default withTM(['three'])(nextConfig);
+module.exports = nextConfig
