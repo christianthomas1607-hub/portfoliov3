@@ -36,7 +36,7 @@ export default function Page() {
             >
               {/* <Gltf castShadow receiveShadow 
               scale={0.315} 
-              position={[0, -0.55, 0]} 
+              position={[0, -0.55, 0]}
               src="/ghost_w_tophat-transformed.glb" /> */}
               <Gltf castShadow receiveShadow 
               scale={.005} 
