@@ -4,8 +4,8 @@ import withTM from 'next-transpile-modules';
 const isProd = process.env.NODE_ENV == 'production';
 
 const nextConfig = {
-  basePath: isProd ? '/Portfolio-cthomas' : '', 
-    assetPrefix: isProd ? '/Portfolio-cthomas' : '', 
+  basePath: isProd ? '/cthomas-portfolio' : '', 
+    assetPrefix: isProd ? '/cthomas-portfolio' : '', 
     images: { unoptimized: true}, 
   transpilePackages: ['three'],
   output: 'export',
