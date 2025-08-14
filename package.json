@@ -6,10 +6,11 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
+    "export": "next export",
     "start": "next start",
     "lint": "next lint",
-  "predeploy": "next build",
-  "deploy": "gh-pages -d out" 
+    "predeploy": "next build",
+    "deploy": "next build && next export && gh-pages -d out"
   },
   "dependencies": {
     "@react-three/drei": "^10.5.1",
